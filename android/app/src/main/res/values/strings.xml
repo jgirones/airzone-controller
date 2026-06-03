@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AirZone Controller</string>
+    <string name="title_activity_main">AirZone Controller</string>
+    <string name="package_name">com.airzone.controller</string>
+    <string name="custom_url_scheme">com.airzone.controller</string>
+</resources>

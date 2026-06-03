@@ -1,0 +1,28 @@
+Copyright (c) 2026 Jordi Girones. All Rights Reserved.
+
+This software and the associated source code, documentation and assets
+(the "Software") are proprietary to the copyright holder. No part of the
+Software may be used, reproduced, distributed, modified, published,
+sublicensed, sold, or otherwise exploited in any form or by any means,
+electronic or mechanical, without the prior written permission of the
+copyright holder.
+
+Viewing the source code through publicly available channels (such as a
+public repository hosting service) does not grant any license or right
+to use the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+This project is an independent, unofficial client that communicates with
+the local HTTP API exposed by Airzone HVAC systems. It is not affiliated
+with, endorsed by, sponsored by, or in any way officially connected to
+Corporación Empresarial Altra S.L. (Airzone) or any of its subsidiaries
+or affiliates. "Airzone" and any related product names are trademarks of
+their respective owners and are used here for descriptive and
+interoperability purposes only.
